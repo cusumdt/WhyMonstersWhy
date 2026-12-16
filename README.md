@@ -26,20 +26,6 @@ This is a game (still in development) created by students from <a href="https://
 - **Tomas Rubianes** - *Art* - <a href="https://sketchfab.com/rasamot"><img height="16" width="16" src="https://unpkg.com/simple-icons@latest/icons/sketchfab.svg" /></a>
 - **Delboni Fabricio** - *Audio* - 
 - **Ingercher Casas Alejandro** - *Audio* - 
-- **Leandro Feer** - *Testing* - 
-- **Ivan Fernandez** - *Testing* -
-- **Tomas Pereyra** - *Testing* - 
-- **Fernando Puig** - *Testing* - 
-- **Nahuel Retamoso** - *Testing* - 
-
-
-This game was also possible thanks to the support of these professors:
-
-- **Sergio Baretto**
-- **Federico Barra**
-- **Jorge Cuéllar**
-- **Fernando Puig**
-- **Eugenio Taboada**
 
 ## Links
 
